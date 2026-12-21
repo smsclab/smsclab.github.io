@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Single-Molecule Surface Chemistry Lab</title>
+<meta name="claude:search" content="Website of a university chemistry research group that studies individual molecules on surfaces with scanning tunneling microscopy and light. A dark magenta STM image opens the page, followed by research themes with figures, the principal investigator, a publication list and a recruiting section. Academic lab homepage, research group site.">
+<meta name="description" content="Single-Molecule Surface Chemistry Lab, Department of Chemistry, POSTECH. We watch individual molecules move, react and exchange energy on surfaces, and learn to steer them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#100b11;--ink:#ece6ee;--mute:#aaa1af;--line:#2c2430;--soft:#171019;--acc:#ff5fa2;--deep:#14060e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em}
+h3{font-size:clamp(21px,2.2vw,26px);line-height:1.2}
+a{color:var(--acc)}
+img,video{max-width:100%;height:auto;display:block}
+p{margin:0 0 1em}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:max(4.5vw,16px)}
+.band{padding-block:clamp(48px,7vw,104px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:12px;font:800 17px Manrope,sans-serif;color:#fff;text-decoration:none;white-space:nowrap}
+.brand img{height:15px;width:auto}
+.brand i{width:1px;height:20px;background:#ffffff55}
+.brand span{color:#ff7ab3}
+.nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav a{color:#efe3ea;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{background:#ffffff1a;color:#fff;outline:none}
+.nav a.cta{background:#e23c86;color:#fff;font-weight:600}
+@media(max-width:760px){.top .wrap{flex-wrap:wrap;height:auto;gap:0;padding-block:8px}.nav{margin-left:0;width:100%}.nav a{padding:10px 8px;font-size:14px}}
+html{scroll-padding-top:100px}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home"><img src="img/postech-white.png" alt="POSTECH" width="324" height="29"><i></i><b>SMSC<span>lab</span></b></a>
+<nav class="nav" aria-label="Sections">
+<a href="#research">Research</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#facilities">Facilities</a><a href="#contact">Contact</a><a class="cta" href="#join">Join us</a>
+</nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--deep) url(img/hero.jpg) center/cover no-repeat;color:#fff;min-height:min(78vh,720px);display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14060ea6 0%,#14060e66 45%,#14060e00 80%),linear-gradient(0deg,#14060eb3,transparent 50%)}
+.hero h1,.hero .sub,.hero .dept{text-shadow:0 2px 18px #14060e,0 1px 3px #14060e}
+.hero .wrap{position:relative;width:100%;padding-block:clamp(56px,10vw,120px)}
+.hero h1{font-size:clamp(40px,6.4vw,78px);font-weight:800;letter-spacing:-.02em;max-width:11em}
+.hero .sub{font:600 clamp(19px,2.2vw,25px)/1.3 Manrope,sans-serif;color:#ffd1e5;margin:20px 0 10px}
+.hero .dept{color:#e9dbe3;font-size:16px;margin:0}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.p{background:#e23c86;color:#fff}.btn.p:hover{background:#f04f96}
+.btn.g{border:1.5px solid #ffffff80;color:#fff}.btn.g:hover{background:#ffffff1a}
+.btn:focus-visible{outline:3px solid #ffd1e5;outline-offset:3px}
+</style>
+<section class="hero" id="home"><div class="wrap">
+<h1>Single-Molecule Surface Chemistry Lab</h1>
+<p class="sub">From seeing molecules to steering them.</p>
+<p class="dept">Department of Chemistry, POSTECH</p>
+<div class="btns"><a class="btn p" href="#join">We are hiring</a><a class="btn g" href="#research">Explore our research</a></div>
+</div></section>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.intro .lead{font:600 clamp(22px,2.6vw,30px)/1.32 Manrope,sans-serif;margin:0}
+.intro p.body{color:var(--mute);margin:18px 0 0;max-width:36em}
+.intro .side{display:grid;gap:16px}
+.intro figure{margin:0;border-radius:14px;overflow:hidden;background:#000}
+.intro figcaption{font-size:14px;color:#cfc6d3;background:#0d0a0f;padding:10px 14px}
+@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap intro">
+<div>
+<p class="lead">We use scanning tunneling microscopy, combined with light, to watch individual molecules move, react, and exchange energy on surfaces, and then to steer them.</p>
+<p class="body">Ensemble measurements report averages. A scanning tunneling microscope (STM) shows each molecule individually: where it sits, how it moves, and when it reacts. This view reveals details that averaging hides, and opens a path toward machines and devices in which a single molecule is the working part.</p>
+</div>
+<div class="side">
+<figure>
+<video src="img/stm-scan.mp4" poster="img/stm-scan-poster.jpg" autoplay muted loop playsinline aria-label="Animation of an STM tip scanning three molecules on a silicon surface while the image builds up line by line"></video>
+<figcaption>An STM image builds up line by line as the tip scans PTCDA, PDI and PMI on Si(111)-7×7.</figcaption>
+</figure>
+<figure>
+<img src="img/intro-groups.jpg" alt="Chemical structures of PTCDA, PDI and PMI beside their STM images, showing how each functional group changes the image" width="1400" height="775">
+<figcaption>Molecules that differ only in their end groups look distinctly different under the STM.</figcaption>
+</figure>
+</div>
+</div></section>
+
+<style>
+.res{background:var(--soft)}
+.res .head{max-width:46em;margin-bottom:clamp(32px,5vw,56px)}
+.res .head p{color:var(--mute);margin-top:14px}
+.topic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4.5vw,64px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.topic:nth-of-type(even) .fig{order:2}
+.topic .num{font:800 15px Manrope,sans-serif;color:var(--acc);margin:0 0 10px}
+.topic h3{margin-bottom:16px}
+.topic p{max-width:34em}
+.fig{margin:0;display:grid;gap:10px}
+.fig img{border-radius:12px;width:100%;background:#000}
+.fig.two{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:center}
+.fig figcaption{font-size:14px;color:var(--mute);grid-column:1/-1}
+.groups{margin-top:clamp(28px,4vw,40px)}
+.groups img{border-radius:12px;width:100%}
+@media(max-width:820px){.topic{grid-template-columns:minmax(0,1fr)}.topic:nth-of-type(even) .fig{order:0}}
+</style>
+<section class="band res" id="research"><div class="wrap">
+<div class="head">
+<h2>Research</h2>
+<p>STM can tell apart molecules that differ by a single functional group, and resolve features smaller than a molecule. We use that view to ask four questions.</p>
+</div>
+
+<div class="topic">
+<figure class="fig two">
+<img src="img/r1-transport.jpg" alt="A flat molecule gliding along a silver surface, leaving a faint trail" loading="lazy" width="1000" height="1000">
+<img src="img/r1-walker.jpg" alt="A two-footed molecule carrying a C60 cargo, shown at three successive steps across a surface" loading="lazy" width="1400" height="788">
+<figcaption>Left: fast one-dimensional transport of a single molecule. Right: a two-footed walker carrying cargo, step by step.</figcaption>
+</figure>
+<div>
+<p class="num">Theme 1</p>
+<h3>Can a single molecule work as a machine?</h3>
+<p>A molecular motor is a single molecule that rotates, travels, or carries cargo when driven by light or electrons. The best-known example is the nanocar: it draws energy from outside, travels along an atomically defined surface, and is tracked with STM much as a car is followed by GPS.</p>
+<p>Speed alone does not make a useful machine. A practical nanocar must go forward, reverse, and turn on demand. We study how molecular structure and molecule–surface interactions control this motion, aiming to understand how an external stimulus is converted into directed movement.</p>
+</div>
+</div>
+
+<div class="topic">
+<figure class="fig">
+<img src="img/r2-light.jpg" alt="Photons travelling as waves into a molecule on a surface, which glows where they are absorbed" loading="lazy" width="1000" height="1000">
+</figure>
+<div>
+<p class="num">Theme 2</p>
+<h3>Can light build molecules on a surface?</h3>
+<p>On-surface synthesis builds molecules and polymers directly on surfaces in vacuum. Every reactant, intermediate, and product can be seen one by one, products form directly on a solid support, and the surface opens reaction pathways that do not exist in solution.</p>
+<p>Most on-surface reactions are driven by heat, which limits selectivity and works mainly on coinage metals. We aim to drive them with light. Photochemical reactions proceed through excited states, so they can be more selective, open new reaction channels, and work without surface diffusion. This may extend on-surface synthesis to semiconductor surfaces.</p>
+</div>
+</div>
+
+<div class="topic">
+<figure class="fig">
+<img src="img/r3-ters.jpg" alt="An STM tip above a hydrogen-bonded water network, with deuterium labels marking a chain of O–D bonds" loading="lazy" width="1000" height="1000">
+</figure>
+<div>
+<p class="num">Theme 3</p>
+<h3>Can we see chemical identity, not just shape?</h3>
+<p>STM and AFM can resolve the bonds inside a molecule, but they measure current or force, not chemical identity. An image alone cannot tell which atoms are bonded or what the bond order is.</p>
+<p>We combine local probes with optical spectroscopy. Tip-enhanced Raman spectroscopy (TERS) maps individual vibrational modes inside a molecule. We extend it to systems where identity is the question, such as hydrogen-bonded water networks of H₂O and D₂O. Because O–H and O–D vibrate at clearly different frequencies, isotope labels act as tracers that show how protons are relayed through the network and how defects guide that transfer.</p>
+</div>
+</div>
+
+<div class="topic">
+<figure class="fig">
+<img src="img/r4-chirality.jpg" alt="An STM tip above a surface where R and L molecules form a hydrogen-bonded network (recognition), grow into alternating chiral stripes (patterning), and interact with an electron spin (spin); below, the R and L molecules drawn as mirror images" loading="lazy" width="1000" height="1250">
+</figure>
+<div>
+<p class="num">Theme 4</p>
+<h3>Can chirality reach beyond the molecule?</h3>
+<p>Like our hands, many molecules come in mirror-image pairs, and that handedness governs how drugs bind and crystals grow. On a surface, chirality gains a new dimension: even flat, achiral molecules turn chiral once they adsorb, and each molecule's handedness is locked in place.</p>
+<p>STM reads that handedness directly, molecule by molecule. We ask how a molecule recognizes the handedness of its neighbor, how these local choices grow into chiral patterns we can steer, and, in the long term, whether a molecule's handedness can be felt by its own unpaired electrons.</p>
+</div>
+</div>
+
+<p style="margin-top:28px;color:var(--mute)">We also study surface diffusion, intermolecular interactions, and more. If something here sparks your curiosity, <a href="mailto:fywpark4@postech.ac.kr">write to us</a> at fywpark4@postech.ac.kr. Good projects often start with a conversation.</p>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),280px));gap:24px;margin-top:32px}
+.card{display:grid;align-content:start;gap:4px}
+.card .ph{width:100%;aspect-ratio:4/5;border-radius:14px;object-fit:cover;background:var(--soft);display:block;margin-bottom:12px}
+.card h3{font-size:21px}
+.card .r{color:var(--mute);font-size:15px;margin:0}
+.card .r a{font-size:15px}
+.more{justify-self:start;margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc);background:none;color:var(--acc);font:600 15px Inter,sans-serif;cursor:pointer}
+.more:hover{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.more:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.open svg{width:100%;aspect-ratio:4/5;border-radius:14px;background:var(--soft);display:block;margin-bottom:12px}
+.open .btn{justify-self:start;margin-top:10px;background:#e23c86;color:#fff}
+.cvp{margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,32px);max-width:900px}
+.cvp[hidden]{display:none}
+.cv h4{font:700 15px Manrope,sans-serif;margin:18px 0 8px;color:var(--acc)}
+.cv h4:first-child{margin-top:0}
+.cv ul{list-style:none;margin:0;padding:0}
+.cv li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cv li span{color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.cv li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="band" id="people"><div class="wrap">
+<h2>People</h2>
+<div class="team">
+<div class="card">
+<img class="ph" src="img/pi.jpg" alt="Portrait of Youngwook Park" loading="lazy" width="700" height="893">
+<h3>Youngwook Park, Ph.D.</h3>
+<p class="r">Principal Investigator<br>Assistant Professor of Chemistry</p>
+<p class="r"><a href="mailto:fywpark4@postech.ac.kr">fywpark4@postech.ac.kr</a></p>
+<button class="more" id="cvbtn" aria-expanded="false" aria-controls="cvp">View CV</button>
+</div>
+<div class="card open">
+<svg viewBox="0 0 400 500" role="img" aria-label="Empty profile placeholder">
+<circle cx="200" cy="190" r="82" fill="var(--line)"/>
+<path d="M60 500c0-100 62-170 140-170s140 70 140 170z" fill="var(--line)"/>
+<text x="200" y="215" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="84" fill="var(--soft)">?</text>
+</svg>
+<h3>Your name could be here</h3>
+<p class="r">Graduate students, undergraduate researchers and postdocs</p>
+<a class="btn" href="#join">See open positions</a>
+</div>
+</div>
+<div class="cvp cv" id="cvp" hidden></div>
+</div></section>
+
+<style>
+.pubs{background:var(--soft)}
+.pubs .note{color:var(--mute);font-size:14.5px;margin:12px 0 28px}
+.yr{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding-block:18px}
+.yr>h3{font-size:18px;color:var(--acc);padding-top:2px}
+.yr ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.yr li{font-size:15.5px}
+.yr .t{font-weight:600}
+.yr .j{font-style:italic}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);border:1px solid currentColor;border-radius:999px;padding:0 9px;margin-left:6px;white-space:nowrap}
+@media(max-width:620px){.yr{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section class="band pubs" id="publications"><div class="wrap">
+<h2>Publications</h2>
+<p class="note">* corresponding author · ‡ equal contribution</p>
+<div id="pubs"></div>
+</div></section>
+
+<style>
+.fac{border-top:1px solid var(--line)}
+.fac .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:end}
+.fac .soon{font:800 clamp(44px,8vw,96px)/.95 Manrope,sans-serif;letter-spacing:-.03em;color:var(--acc);margin:0}
+.fac p{color:var(--mute);max-width:34em;margin:0}
+.fac p b{color:var(--ink);display:block;font:700 20px/1.3 Manrope,sans-serif;margin-bottom:8px}
+@media(max-width:760px){.fac .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fac" id="facilities"><div class="wrap">
+<h2>Facilities</h2>
+<div class="g" style="margin-top:28px">
+<p class="soon">Coming soon.</p>
+<p><b>Our ultrahigh-vacuum STM laboratory is taking shape.</b>At its heart will be a low-temperature STM with optical coupling, alongside complementary surface analysis instruments. We are building it from the ground up in Laboratory Building 1. Check back soon to see it come together.</p>
+</div>
+</div></section>
+
+<style>
+.join{background:var(--deep);color:#f3e9ef}
+.join .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.join h2{color:#fff}
+.join .lead{font:600 clamp(19px,2vw,23px)/1.4 Manrope,sans-serif;color:#ffd1e5;margin:18px 0 22px}
+.join ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:12px}
+.join li{padding-left:18px;position:relative}
+.join li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:#e23c86}
+.join li b{color:#fff}
+.join img{border-radius:14px;width:100%;max-height:560px;object-fit:cover}
+.join .small{color:#cdbfc7;font-size:15px;margin-top:20px}
+@media(max-width:820px){.join .g{grid-template-columns:minmax(0,1fr)}.join img{max-height:340px}}
+</style>
+<section class="band join" id="join"><div class="wrap g">
+<div>
+<h2>Join us</h2>
+<p class="lead">We are recruiting graduate students, undergraduate researchers, and postdocs from chemistry, physics, and materials science.</p>
+<ul>
+<li><b>See</b> single molecules directly and make them move, switch, and react.</li>
+<li><b>Build</b> an ultrahigh-vacuum STM system from the ground up.</li>
+<li><b>Ask</b> questions that only single-molecule experiments can answer.</li>
+</ul>
+<p>Send a short note on your interests to <a href="mailto:fywpark4@postech.ac.kr" style="color:#ff8fc0">fywpark4@postech.ac.kr</a>.</p>
+<a class="btn p" href="mailto:fywpark4@postech.ac.kr?subject=Joining%20the%20SMSC%20Lab">Email Prof. Park</a>
+<p class="small">For application schedules and requirements, check the <a href="https://adm-g.postech.ac.kr/ENG/" style="color:#ff8fc0">POSTECH graduate admissions website</a>.</p>
+<p class="small">Undergraduates may also apply through the POSTECH Chemistry summer and winter undergraduate research programs.</p>
+</div>
+<img src="img/join.jpg" alt="An ultrahigh-vacuum STM system with optics, lit in green laser light" loading="lazy" width="700" height="877">
+</div></section>
+
+<style>
+.foot{background:#0b0408;color:#d9cdd4;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:28px 48px;padding-block:48px}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.foot h3{font-size:17px;color:#fff;margin-bottom:10px}
+.foot p{margin:0}
+.foot a{color:#ff8fc0}
+.foot .c{grid-column:1/-1;color:#9a8d95;font-size:14px;border-top:1px solid #2a1d24;padding-top:18px}
+</style>
+<footer class="foot" id="contact"><div class="wrap">
+<div><h3>Single-Molecule Surface Chemistry Lab</h3><p><a href="https://chem.postech.ac.kr/EN/">Department of Chemistry</a><br><a href="https://www.postech.ac.kr/eng/index.do">Pohang University of Science and Technology (POSTECH)</a></p></div>
+<div><h3>Visit</h3><p>Laboratory Building 1, Room 111<br>77 Cheongam-ro, Nam-gu, Pohang 37673<br>Republic of Korea<br><a href="https://www.google.com/maps/search/?api=1&amp;query=POSTECH+77+Cheongam-ro+Pohang">Open in Google Maps</a></p></div>
+<div><h3>Contact</h3><p>Prof. Youngwook Park<br><a href="mailto:fywpark4@postech.ac.kr">fywpark4@postech.ac.kr</a><br><a href="tel:+82542792123">+82-54-279-2123</a></p></div>
+<p class="c">© 2026 Single-Molecule Surface Chemistry Lab, POSTECH</p>
+</div></footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cv=[
+ ['Appointments',[['2026–present','Assistant Professor, Department of Chemistry, POSTECH'],['2022–2026','Postdoctoral Researcher, Department of Physical Chemistry, Fritz Haber Institute of the Max Planck Society (Prof. Martin Wolf, Dr. Akitoshi Shiotari)'],['2020–2021','Postdoctoral Fellow, Department of Physics, University of California, Irvine (Prof. Wilson Ho)'],['2020','Postdoctoral Researcher, Department of Chemistry, Seoul National University (Prof. Heon Kang)']]],
+ ['Education',[['2020','Ph.D. in Physical Chemistry, Seoul National University (Advisor: Prof. Heon Kang)'],['2013','B.S. in Chemistry, Seoul National University']]],
+ ['Honors and awards',[['2024','Young Researcher Prize, 10th International Symposium on Surface Science'],['2020–2021','NRF Postdoctoral Fellowship for Overseas Research, National Research Foundation of Korea'],['2020','Outstanding Doctoral Dissertation Award, College of Natural Sciences, Seoul National University'],['2015–2020','Global Ph.D. Fellowship, National Research Foundation of Korea']]]
+];
+document.getElementById('cvp').innerHTML=cv.map(([h,rows])=>`<h4>${h}</h4><ul>${rows.map(([y,t])=>`<li><span>${y}</span>${esc(t)}</li>`).join('')}</ul>`).join('');
+
+const cb=document.getElementById('cvbtn'),cp=document.getElementById('cvp');
+cb.addEventListener('click',()=>{const o=cp.hidden;cp.hidden=!o;cb.setAttribute('aria-expanded',String(o));cb.textContent=o?'Hide CV':'View CV';});
+// [year, authors, title, journal (italic), rest, tag]
+const P=[
+['In preparation','Y. Park*, A. Hammud, M. Wolf and A. Shiotari*','Plasmon chemistry of hydrogen-bonded two-dimensional molecular network on surfaces.','','In preparation.'],
+['In preparation','Y. Park*, H. Jung, M. Wolf and A. Shiotari*','Quasiperiodic two-dimensional enantiomeric assembly via cooperative chiral recognition through hydrogen bonds.','','In preparation.'],
+['2026','S. Liu, Y. Park, J. Yoshinobu, T. Kumagai, M. Wolf and A. Shiotari*','Thermodynamics and kinetics of two-dimensional H₂ gas on Ag(111) studied by tip-enhanced Raman spectroscopy.','Nano Lett.','2026, 26, 6868–6873.'],
+['2025','Y. Park*, I. Hamada, M. Wolf and A. Shiotari*','Submolecular-resolution probing of vibrational anharmonicity using tip-enhanced Raman spectroscopy.','Angew. Chem. Int. Ed.','2025, 64, e202514215.','Hot paper'],
+['2025','H. Wiedenhaupt, F. Schulz, L. E. Parra López, A. Hammud, Y. Park, A. Shiotari, T. Kumagai, M. Wolf and M. Müller*','Plasmonic light emission by inelastic charge transport in ultrathin zinc oxide/metal heterostructures.','Nano Lett.','2025, 25, 2870–2877.'],
+['2024','B. Cirera‡*, S. Liu‡, Y. Park, I. Hamada, M. Wolf, A. Shiotari and T. Kumagai','Single-molecule tip-enhanced Raman spectroscopy of C60 on the Si(111)-7×7 surface.','Phys. Chem. Chem. Phys.','2024, 26, 21325–21331.'],
+['2024','Y. Park*, I. Hamada, A. Hammud, T. Kumagai, M. Wolf and A. Shiotari*','Atomic-precision control of plasmon-induced single-molecule switching in a metal–semiconductor nanojunction.','Nat. Commun.','2024, 15, 6709.'],
+['2024','J. Yao, Y. Park, W. Shi, S. Chen and W. Ho*','Origin of photoinduced DC current and two-level population dynamics in a single molecule.','Sci. Adv.','2024, 10, eadk9211.'],
+['2021','Y. Park, S. Shin and H. Kang*','Recent progress in the manipulation of molecules with DC electric fields.','Acc. Chem. Res.','2021, 54, 323–331.'],
+['2020','H. Kang, Y. Park, S. Shin and H. Kang*','Electric field effect on condensed-phase molecular systems. X. Interconversion dynamics and vibrational Stark effect of hydrogen chloride clusters in an argon matrix.','J. Phys. Chem. B','2020, 124, 4581–4589.'],
+['2020','Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IX. Control of proton displacement in matrix-isolated hydrogen chloride–water complexes.','J. Phys. Chem. C','2020, 124, 1129–1134.'],
+['2019','H. Kang, J. Maurais, Y. Park, P. Ayotte and H. Kang*','Electric field effect on condensed-phase molecular systems. VIII. Vibrational Stark effect and dipolar inversion in carbon monoxide crystal.','J. Phys. Chem. C','2019, 123, 31262–31271.'],
+['2019','Y. Park, H. Kang, R. W. Field* and H. Kang*','The frequency-domain infrared spectrum of ammonia encodes changes in molecular dynamics caused by a DC electric field.','Proc. Natl. Acad. Sci. U.S.A.','2019, 116, 23444–23447.','Featured in Science'],
+['2019','Y. Park, J. H. Lim, J. Y. Lee* and H. Kang*','Electric field effect on condensed-phase molecular systems. VII. Vibrational Stark sensitivity of spatially oriented water molecules in an argon matrix.','J. Phys. Chem. C','2019, 123, 9868–9874.'],
+['2018','Y. Park‡, S. Shin‡ and H. Kang*','Entropy-driven spontaneous reaction in cryogenic ice: Dissociation of fluoroacetic acids.','J. Phys. Chem. Lett.','2018, 9, 4282–4286.'],
+['2018','H. Kang, Y. Park, Z. H. Kim* and H. Kang*','Electric field effect on condensed-phase molecular systems. VI. Field-driven orientation of hydrogen chloride in an argon matrix.','J. Phys. Chem. A','2018, 122, 2871–2876.'],
+['2018','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. V. Acid–base proton transfer at the interface of molecular films.','J. Phys. Chem. C','2018, 122, 4901–4907.'],
+['2017','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IV. Conformational change of 1,2-dichloroethane in a frozen molecular solid.','J. Phys. Chem. C','2017, 121, 25342–25346.'],
+['2017','S. Shin, Y. Park, Y. Kim and H. Kang*','Dissociation of trifluoroacetic acid in amorphous solid water: Charge-delocalized hydroniums and Zundel continuum absorption.','J. Phys. Chem. C','2017, 121, 12842–12848.'],
+['2017','Y. Park, H. Kang and H. Kang*','Brute force orientation of matrix-isolated molecules: Reversible reorientation of formaldehyde in an argon matrix toward perfect alignment.','Angew. Chem. Int. Ed.','2017, 56, 1046–1049.','Hot paper'],
+['2016','H. Kang, S. Shin, Y. Park and H. Kang*','Electric field effect on condensed-phase molecular systems. III. The origin of the field-induced change in the vibrational frequency of adsorbed CO on Pt(111).','J. Phys. Chem. C','2016, 120, 17579–17587.'],
+['Book','Y. Park','Manipulation of matrix-isolated molecules and molecular clusters with electrostatic fields.','Springer Theses','Springer Nature, 2020.']
+];
+const me=a=>esc(a).replace(/Y\. Park(‡|\*)*/g,m=>`<b>${m}</b>`);
+const years=[...new Set(P.map(p=>p[0]))];
+document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${P.filter(p=>p[0]===y).map(([,a,t,j,r,tag])=>`<li>${me(a)}, <span class="t">${esc(t)}</span> ${j?`<span class="j">${esc(j)}</span> `:''}${esc(r)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</li>`).join('')}</ol></div>`).join('');
+}
+</script>
+</body>
+</html>
