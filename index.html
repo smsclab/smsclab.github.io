@@ -19,6 +19,7 @@ h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em}
 h3{font-size:clamp(21px,2.2vw,26px);line-height:1.2}
 a{color:var(--acc)}
 img,video{max-width:100%;height:auto;display:block}
+img,video{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 p{margin:0 0 1em}
 .wrap{max-width:1320px;margin:0 auto;padding-inline:max(4.5vw,16px)}
 .band{padding-block:clamp(48px,7vw,104px)}
@@ -337,6 +338,13 @@ const me=a=>esc(a).replace(/Y\. Park(‡|\*)*/g,m=>`<b>${m}</b>`);
 const years=[...new Set(P.map(p=>p[0]))];
 document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${P.filter(p=>p[0]===y).map(([,a,t,j,r,tag])=>`<li>${me(a)}, <span class="t">${esc(t)}</span> ${j?`<span class="j">${esc(j)}</span> `:''}${esc(r)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</li>`).join('')}</ol></div>`).join('');
 }
+</script>
+<script>
+// Discourage casual saving of figures: no right-click menu or dragging on images and video
+for(const t of ['contextmenu','dragstart'])document.addEventListener(t,e=>{
+  const el=e.target;
+  if(el.closest&&!el.closest('a')&&el.closest('img,video,.hero'))e.preventDefault();
+});
 </script>
 <script data-goatcounter="https://smsclab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
