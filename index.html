@@ -176,7 +176,7 @@ html{scroll-padding-top:100px}
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),280px));gap:24px;margin-top:32px}
 .card{display:grid;align-content:start;gap:4px}
 .card .ph{width:100%;aspect-ratio:4/5;border-radius:14px;object-fit:cover;background:var(--soft);display:block;margin-bottom:12px}
-.card .cred{font-size:12px;line-height:1.3;color:var(--mute);opacity:.75;margin:12px 0 0}
+.card .cred{font-size:12px;line-height:1.3;color:var(--mute);opacity:.75;margin:-6px 0 8px}
 .card h3{font-size:21px}
 .card .r{color:var(--mute);font-size:15px;margin:0}
 .card .r a{font-size:15px}
@@ -199,11 +199,11 @@ html{scroll-padding-top:100px}
 <div class="team">
 <div class="card">
 <img class="ph" src="img/pi.jpg" alt="Portrait of Youngwook Park" loading="lazy" width="700" height="893">
+<p class="cred">Photo: Albrecht Ropers</p>
 <h3>Youngwook Park, Ph.D.</h3>
 <p class="r">Principal Investigator<br>Assistant Professor of Chemistry</p>
 <p class="r"><a data-goatcounter-click="email-people" data-goatcounter-title="email-people" href="mailto:fywpark4@postech.ac.kr">fywpark4@postech.ac.kr</a></p>
 <button data-goatcounter-click="button-view-cv" data-goatcounter-title="button-view-cv" class="more" id="cvbtn" aria-expanded="false" aria-controls="cvp">View CV</button>
-<p class="cred">Photo: Albrecht Ropers</p>
 </div>
 <div class="card open">
 <svg viewBox="0 0 400 500" role="img" aria-label="Empty profile placeholder">
@@ -211,6 +211,7 @@ html{scroll-padding-top:100px}
 <path d="M60 500c0-100 62-170 140-170s140 70 140 170z" fill="var(--line)"/>
 <text x="200" y="215" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="84" fill="var(--soft)">?</text>
 </svg>
+<p class="cred" aria-hidden="true">&nbsp;</p>
 <h3>You, perhaps?</h3>
 <p class="r">Join as one of our first graduate students, undergraduate researchers or postdocs.</p>
 <a data-goatcounter-click="button-open-positions" data-goatcounter-title="button-open-positions" class="btn" href="#join">See open positions</a>
