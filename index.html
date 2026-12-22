@@ -225,6 +225,8 @@ html{scroll-padding-top:100px}
 .yr ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .yr li{font-size:15.5px}
 .yr .t{font-weight:600}
+.yr .t a{color:inherit;text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:3px}
+.yr .t a:hover,.yr .t a:focus-visible{color:var(--acc);text-decoration-color:currentColor}
 .yr .j{font-style:italic}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);border:1px solid currentColor;border-radius:999px;padding:0 9px;margin-left:6px;white-space:nowrap}
 @media(max-width:620px){.yr{grid-template-columns:minmax(0,1fr);gap:8px}}
@@ -309,34 +311,34 @@ document.getElementById('cvp').innerHTML=cv.map(([h,rows])=>`<h4>${h}</h4><ul>${
 
 const cb=document.getElementById('cvbtn'),cp=document.getElementById('cvp');
 cb.addEventListener('click',()=>{const o=cp.hidden;cp.hidden=!o;cb.setAttribute('aria-expanded',String(o));cb.textContent=o?'Hide CV':'View CV';});
-// [year, authors, title, journal (italic), rest, tag]
+// [year, authors, title, journal (italic), rest, tag, DOI]
 const P=[
 ['In preparation','Y. Park*, A. Hammud, M. Wolf and A. Shiotari*','Plasmon chemistry of hydrogen-bonded two-dimensional molecular network on surfaces.','','In preparation.'],
 ['In preparation','Y. Park*, H. Jung, M. Wolf and A. Shiotari*','Quasiperiodic two-dimensional enantiomeric assembly via cooperative chiral recognition through hydrogen bonds.','','In preparation.'],
-['2026','S. Liu, Y. Park, J. Yoshinobu, T. Kumagai, M. Wolf and A. Shiotari*','Thermodynamics and kinetics of two-dimensional H₂ gas on Ag(111) studied by tip-enhanced Raman spectroscopy.','Nano Lett.','2026, 26, 6868–6873.'],
-['2025','Y. Park*, I. Hamada, M. Wolf and A. Shiotari*','Submolecular-resolution probing of vibrational anharmonicity using tip-enhanced Raman spectroscopy.','Angew. Chem. Int. Ed.','2025, 64, e202514215.','Hot paper'],
-['2025','H. Wiedenhaupt, F. Schulz, L. E. Parra López, A. Hammud, Y. Park, A. Shiotari, T. Kumagai, M. Wolf and M. Müller*','Plasmonic light emission by inelastic charge transport in ultrathin zinc oxide/metal heterostructures.','Nano Lett.','2025, 25, 2870–2877.'],
-['2024','B. Cirera‡*, S. Liu‡, Y. Park, I. Hamada, M. Wolf, A. Shiotari and T. Kumagai','Single-molecule tip-enhanced Raman spectroscopy of C60 on the Si(111)-7×7 surface.','Phys. Chem. Chem. Phys.','2024, 26, 21325–21331.'],
-['2024','Y. Park*, I. Hamada, A. Hammud, T. Kumagai, M. Wolf and A. Shiotari*','Atomic-precision control of plasmon-induced single-molecule switching in a metal–semiconductor nanojunction.','Nat. Commun.','2024, 15, 6709.'],
-['2024','J. Yao, Y. Park, W. Shi, S. Chen and W. Ho*','Origin of photoinduced DC current and two-level population dynamics in a single molecule.','Sci. Adv.','2024, 10, eadk9211.'],
-['2021','Y. Park, S. Shin and H. Kang*','Recent progress in the manipulation of molecules with DC electric fields.','Acc. Chem. Res.','2021, 54, 323–331.'],
-['2020','H. Kang, Y. Park, S. Shin and H. Kang*','Electric field effect on condensed-phase molecular systems. X. Interconversion dynamics and vibrational Stark effect of hydrogen chloride clusters in an argon matrix.','J. Phys. Chem. B','2020, 124, 4581–4589.'],
-['2020','Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IX. Control of proton displacement in matrix-isolated hydrogen chloride–water complexes.','J. Phys. Chem. C','2020, 124, 1129–1134.'],
-['2019','H. Kang, J. Maurais, Y. Park, P. Ayotte and H. Kang*','Electric field effect on condensed-phase molecular systems. VIII. Vibrational Stark effect and dipolar inversion in carbon monoxide crystal.','J. Phys. Chem. C','2019, 123, 31262–31271.'],
-['2019','Y. Park, H. Kang, R. W. Field* and H. Kang*','The frequency-domain infrared spectrum of ammonia encodes changes in molecular dynamics caused by a DC electric field.','Proc. Natl. Acad. Sci. U.S.A.','2019, 116, 23444–23447.','Featured in Science'],
-['2019','Y. Park, J. H. Lim, J. Y. Lee* and H. Kang*','Electric field effect on condensed-phase molecular systems. VII. Vibrational Stark sensitivity of spatially oriented water molecules in an argon matrix.','J. Phys. Chem. C','2019, 123, 9868–9874.'],
-['2018','Y. Park‡, S. Shin‡ and H. Kang*','Entropy-driven spontaneous reaction in cryogenic ice: Dissociation of fluoroacetic acids.','J. Phys. Chem. Lett.','2018, 9, 4282–4286.'],
-['2018','H. Kang, Y. Park, Z. H. Kim* and H. Kang*','Electric field effect on condensed-phase molecular systems. VI. Field-driven orientation of hydrogen chloride in an argon matrix.','J. Phys. Chem. A','2018, 122, 2871–2876.'],
-['2018','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. V. Acid–base proton transfer at the interface of molecular films.','J. Phys. Chem. C','2018, 122, 4901–4907.'],
-['2017','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IV. Conformational change of 1,2-dichloroethane in a frozen molecular solid.','J. Phys. Chem. C','2017, 121, 25342–25346.'],
-['2017','S. Shin, Y. Park, Y. Kim and H. Kang*','Dissociation of trifluoroacetic acid in amorphous solid water: Charge-delocalized hydroniums and Zundel continuum absorption.','J. Phys. Chem. C','2017, 121, 12842–12848.'],
-['2017','Y. Park, H. Kang and H. Kang*','Brute force orientation of matrix-isolated molecules: Reversible reorientation of formaldehyde in an argon matrix toward perfect alignment.','Angew. Chem. Int. Ed.','2017, 56, 1046–1049.','Hot paper'],
-['2016','H. Kang, S. Shin, Y. Park and H. Kang*','Electric field effect on condensed-phase molecular systems. III. The origin of the field-induced change in the vibrational frequency of adsorbed CO on Pt(111).','J. Phys. Chem. C','2016, 120, 17579–17587.'],
-['Book','Y. Park','Manipulation of matrix-isolated molecules and molecular clusters with electrostatic fields.','Springer Theses','Springer Nature, 2020.']
+['2026','S. Liu, Y. Park, J. Yoshinobu, T. Kumagai, M. Wolf and A. Shiotari*','Thermodynamics and kinetics of two-dimensional H₂ gas on Ag(111) studied by tip-enhanced Raman spectroscopy.','Nano Lett.','2026, 26, 6868–6873.','','10.1021/acs.nanolett.6c00325'],
+['2025','Y. Park*, I. Hamada, M. Wolf and A. Shiotari*','Submolecular-resolution probing of vibrational anharmonicity using tip-enhanced Raman spectroscopy.','Angew. Chem. Int. Ed.','2025, 64, e202514215.','Hot paper','10.1002/anie.202514215'],
+['2025','H. Wiedenhaupt, F. Schulz, L. E. Parra López, A. Hammud, Y. Park, A. Shiotari, T. Kumagai, M. Wolf and M. Müller*','Plasmonic light emission by inelastic charge transport in ultrathin zinc oxide/metal heterostructures.','Nano Lett.','2025, 25, 2870–2877.','','10.1021/acs.nanolett.4c06099'],
+['2024','B. Cirera‡*, S. Liu‡, Y. Park, I. Hamada, M. Wolf, A. Shiotari and T. Kumagai','Single-molecule tip-enhanced Raman spectroscopy of C60 on the Si(111)-7×7 surface.','Phys. Chem. Chem. Phys.','2024, 26, 21325–21331.','','10.1039/d4cp01803f'],
+['2024','Y. Park*, I. Hamada, A. Hammud, T. Kumagai, M. Wolf and A. Shiotari*','Atomic-precision control of plasmon-induced single-molecule switching in a metal–semiconductor nanojunction.','Nat. Commun.','2024, 15, 6709.','','10.1038/s41467-024-51000-w'],
+['2024','J. Yao, Y. Park, W. Shi, S. Chen and W. Ho*','Origin of photoinduced DC current and two-level population dynamics in a single molecule.','Sci. Adv.','2024, 10, eadk9211.','','10.1126/sciadv.adk9211'],
+['2021','Y. Park, S. Shin and H. Kang*','Recent progress in the manipulation of molecules with DC electric fields.','Acc. Chem. Res.','2021, 54, 323–331.','','10.1021/acs.accounts.0c00609'],
+['2020','H. Kang, Y. Park, S. Shin and H. Kang*','Electric field effect on condensed-phase molecular systems. X. Interconversion dynamics and vibrational Stark effect of hydrogen chloride clusters in an argon matrix.','J. Phys. Chem. B','2020, 124, 4581–4589.','','10.1021/acs.jpcb.0c02652'],
+['2020','Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IX. Control of proton displacement in matrix-isolated hydrogen chloride–water complexes.','J. Phys. Chem. C','2020, 124, 1129–1134.','','10.1021/acs.jpcc.9b09250'],
+['2019','H. Kang, J. Maurais, Y. Park, P. Ayotte and H. Kang*','Electric field effect on condensed-phase molecular systems. VIII. Vibrational Stark effect and dipolar inversion in carbon monoxide crystal.','J. Phys. Chem. C','2019, 123, 31262–31271.','','10.1021/acs.jpcc.9b08902'],
+['2019','Y. Park, H. Kang, R. W. Field* and H. Kang*','The frequency-domain infrared spectrum of ammonia encodes changes in molecular dynamics caused by a DC electric field.','Proc. Natl. Acad. Sci. U.S.A.','2019, 116, 23444–23447.','Featured in Science','10.1073/pnas.1914432116'],
+['2019','Y. Park, J. H. Lim, J. Y. Lee* and H. Kang*','Electric field effect on condensed-phase molecular systems. VII. Vibrational Stark sensitivity of spatially oriented water molecules in an argon matrix.','J. Phys. Chem. C','2019, 123, 9868–9874.','','10.1021/acs.jpcc.9b00564'],
+['2018','Y. Park‡, S. Shin‡ and H. Kang*','Entropy-driven spontaneous reaction in cryogenic ice: Dissociation of fluoroacetic acids.','J. Phys. Chem. Lett.','2018, 9, 4282–4286.','','10.1021/acs.jpclett.8b01825'],
+['2018','H. Kang, Y. Park, Z. H. Kim* and H. Kang*','Electric field effect on condensed-phase molecular systems. VI. Field-driven orientation of hydrogen chloride in an argon matrix.','J. Phys. Chem. A','2018, 122, 2871–2876.','','10.1021/acs.jpca.7b11740'],
+['2018','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. V. Acid–base proton transfer at the interface of molecular films.','J. Phys. Chem. C','2018, 122, 4901–4907.','','10.1021/acs.jpcc.7b12161'],
+['2017','S. Shin, Y. Park, H. Kang and H. Kang*','Electric field effect on condensed-phase molecular systems. IV. Conformational change of 1,2-dichloroethane in a frozen molecular solid.','J. Phys. Chem. C','2017, 121, 25342–25346.','','10.1021/acs.jpcc.7b09064'],
+['2017','S. Shin, Y. Park, Y. Kim and H. Kang*','Dissociation of trifluoroacetic acid in amorphous solid water: Charge-delocalized hydroniums and Zundel continuum absorption.','J. Phys. Chem. C','2017, 121, 12842–12848.','','10.1021/acs.jpcc.7b03415'],
+['2017','Y. Park, H. Kang and H. Kang*','Brute force orientation of matrix-isolated molecules: Reversible reorientation of formaldehyde in an argon matrix toward perfect alignment.','Angew. Chem. Int. Ed.','2017, 56, 1046–1049.','Hot paper','10.1002/anie.201610948'],
+['2016','H. Kang, S. Shin, Y. Park and H. Kang*','Electric field effect on condensed-phase molecular systems. III. The origin of the field-induced change in the vibrational frequency of adsorbed CO on Pt(111).','J. Phys. Chem. C','2016, 120, 17579–17587.','','10.1021/acs.jpcc.6b05494'],
+['Book','Y. Park','Manipulation of matrix-isolated molecules and molecular clusters with electrostatic fields.','Springer Theses','Springer Nature, 2020.','','10.1007/978-981-15-8693-4']
 ];
 const me=a=>esc(a).replace(/Y\. Park(‡|\*)*/g,m=>`<b>${m}</b>`);
 const years=[...new Set(P.map(p=>p[0]))];
-document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${P.filter(p=>p[0]===y).map(([,a,t,j,r,tag])=>`<li>${me(a)}, <span class="t">${esc(t)}</span> ${j?`<span class="j">${esc(j)}</span> `:''}${esc(r)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</li>`).join('')}</ol></div>`).join('');
+document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${P.filter(p=>p[0]===y).map(([,a,t,j,r,tag,doi])=>`<li>${me(a)}, <span class="t">${doi?`<a href="https://doi.org/${doi}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</span> ${j?`<span class="j">${esc(j)}</span> `:''}${esc(r)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</li>`).join('')}</ol></div>`).join('');
 }
 </script>
 <script>
