@@ -338,5 +338,6 @@ const years=[...new Set(P.map(p=>p[0]))];
 document.getElementById('pubs').innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${P.filter(p=>p[0]===y).map(([,a,t,j,r,tag])=>`<li>${me(a)}, <span class="t">${esc(t)}</span> ${j?`<span class="j">${esc(j)}</span> `:''}${esc(r)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</li>`).join('')}</ol></div>`).join('');
 }
 </script>
+<script data-goatcounter="https://smsclab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
